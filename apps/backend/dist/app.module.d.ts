@@ -1,3 +1,4 @@
+import 'dotenv/config';
 export declare const ObserveModule: {
     new (httpAdapterHost: import("@nestjs/core", { with: { "resolution-mode": "import" } }).HttpAdapterHost, asyncLocalStorage: import("async_hooks").AsyncLocalStorage<Map<string, any>>, options: import("@nestjs/observe", { with: { "resolution-mode": "import" } }).ObserveModuleOptionsWithDefaults): {
         readonly logger: import("@nestjs/common", { with: { "resolution-mode": "import" } }).Logger;
